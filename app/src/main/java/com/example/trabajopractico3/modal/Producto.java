@@ -8,7 +8,7 @@ public class Producto {
     private double precio;
 
     public Producto(String codigo, String descripcion, double precio) {
-        codigo = codigo;
+        this.codigo = codigo;
         this.descripcion = descripcion;
         this.precio = precio;
     }

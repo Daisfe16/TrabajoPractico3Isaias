@@ -55,6 +55,9 @@ public class ListarFragment extends Fragment {
             @Override
             public void onChanged(String s) {
                 Toast.makeText(getContext(), s, Toast.LENGTH_SHORT).show();
+                binding.etCodigo.setText("");
+                binding.etDescrip.setText("");
+                binding.etPrecio.setText("");
             }
         });
 
